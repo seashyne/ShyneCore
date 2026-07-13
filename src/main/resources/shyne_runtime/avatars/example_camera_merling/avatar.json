@@ -1,0 +1,14 @@
+{
+  "id": "example_camera_merling",
+  "name": "Example Camera Merling",
+  "version": "1.0.0",
+  "main": "script.lua",
+  "model": "model.bbmodel",
+  "replace_vanilla": true,
+  "online_sync": true,
+  "first_person_masking": true,
+  "local_camera": true,
+  "texture_sync_mode": "manifest",
+  "synced_schema": "synced.schema.json",
+  "description": "camera and schema example avatar"
+}

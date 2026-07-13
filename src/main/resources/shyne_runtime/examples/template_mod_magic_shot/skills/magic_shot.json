@@ -1,0 +1,23 @@
+{
+  "skill_id": "template.magic_shot",
+  "display_name": "Magic Shot",
+  "description": "Starter projectile skill for the template mod.",
+  "cast_type": "projectile",
+  "default_slot": "primary",
+  "mana_cost": 8,
+  "cooldown_ticks": 12,
+  "combo_window_ticks": 18,
+  "model_id": "template_mod_magic_shot:arcane_bolt",
+  "animation": "flash",
+  "tags": ["template", "starter", "projectile"],
+  "requirement": {
+    "min_level": 1,
+    "required_skills": [],
+    "required_weapon_tag": "focus"
+  },
+  "payload": {
+    "projectile_speed": 1.55,
+    "damage": 8.0,
+    "impact_animation": "flash"
+  }
+}

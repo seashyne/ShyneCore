@@ -1,0 +1,9 @@
+{
+  "id": "template_magic_x",
+  "name": "Template Magic X",
+  "version": "1.0.0",
+  "author": "Seashyne",
+  "description": "Lua template: press X to fire a magic bolt.",
+  "script_engine": "lua",
+  "entry": "main.lua"
+}

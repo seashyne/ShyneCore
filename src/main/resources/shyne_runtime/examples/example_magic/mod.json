@@ -1,0 +1,9 @@
+{
+  "id": "example_magic",
+  "name": "Example Magic Powers",
+  "version": "1.3.0",
+  "author": "OpenAI",
+  "description": "Template magic mod using attach_model, textured bbmodel rendering, and animation actions.",
+  "script_engine": "lua",
+  "entry": "main.lua"
+}

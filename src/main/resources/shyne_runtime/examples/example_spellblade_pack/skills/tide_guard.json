@@ -1,0 +1,21 @@
+{
+  "skill_id": "sea.guard",
+  "display_name": "Tide Guard",
+  "description": "Summons a short-lived guard orb for the utility slot.",
+  "cast_type": "summon",
+  "default_slot": "utility",
+  "mana_cost": 15,
+  "cooldown_ticks": 22,
+  "combo_window_ticks": 20,
+  "model_id": "example_spellblade_pack:arcane_bolt",
+  "animation": "flash",
+  "tags": ["sea", "utility", "summon"],
+  "requirement": {
+    "min_level": 2,
+    "required_skills": ["sea.arc"],
+    "required_weapon_tag": "focus"
+  },
+  "payload": {
+    "duration_ticks": 120
+  }
+}

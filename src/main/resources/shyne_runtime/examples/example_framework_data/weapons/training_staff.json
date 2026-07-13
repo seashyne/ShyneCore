@@ -1,0 +1,15 @@
+{
+  "weapon_id": "mage.training_staff",
+  "display_name": "Training Staff",
+  "item_id": "minecraft:blaze_rod",
+  "model_id": "example_magic:aura_ring",
+  "class_tag": "staff",
+  "granted_skills": ["mage.arc_bolt"],
+  "stat_modifiers": {
+    "power": 2.0,
+    "focus": 1.0
+  },
+  "payload": {
+    "swing_animation": "pulse"
+  }
+}

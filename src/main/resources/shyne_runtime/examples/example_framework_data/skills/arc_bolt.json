@@ -1,0 +1,23 @@
+{
+  "skill_id": "mage.arc_bolt",
+  "display_name": "Arc Bolt",
+  "description": "Starter projectile spell for the framework example.",
+  "cast_type": "projectile",
+  "default_slot": "primary",
+  "mana_cost": 8,
+  "cooldown_ticks": 12,
+  "combo_window_ticks": 18,
+  "model_id": "example_magic:aura_ring",
+  "animation": "pulse",
+  "tags": ["mage", "starter", "projectile"],
+  "requirement": {
+    "min_level": 1,
+    "required_skills": [],
+    "required_weapon_tag": "staff"
+  },
+  "payload": {
+    "projectile_speed": 1.2,
+    "damage": 6.0,
+    "impact_animation": "pulse"
+  }
+}

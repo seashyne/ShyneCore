@@ -1,0 +1,63 @@
+{
+  "meta": {"format_version": "4.10", "model_format": "free", "box_uv": false},
+  "name": "Arcane Bolt",
+  "resolution": {"width": 32, "height": 32},
+  "textures": [
+    {"id": "0", "name": "arcane_bolt", "relative_path": "../textures/arcane_bolt.png", "width": 32, "height": 32}
+  ],
+  "elements": [
+    {
+      "name": "bolt_core",
+      "type": "cube",
+      "from": [-3, 0, -3],
+      "to": [3, 1, 3],
+      "origin": [0, 0.5, 0],
+      "parent": "bone-root",
+      "faces": {
+        "north": {"uv": [0, 0, 6, 1]},
+        "south": {"uv": [0, 1, 6, 2]},
+        "west":  {"uv": [6, 0, 7, 1]},
+        "east":  {"uv": [7, 0, 8, 1]},
+        "up":    {"uv": [0, 2, 6, 8]},
+        "down":  {"uv": [6, 2, 12, 8]}
+      }
+    }
+  ],
+  "outliner": [
+    {"name": "root", "uuid": "bone-root", "origin": [0, 0.5, 0], "children": []}
+  ],
+  "animations": [
+    {
+      "name": "spin",
+      "length": 0.8,
+      "loop": "loop",
+      "animators": {
+        "bone-root": {
+          "rotation": {
+            "0": {"vector": [0, 0, 0], "easing": "linear"},
+            "0.8": {"vector": [0, 360, 0], "easing": "linear"}
+          },
+          "scale": {
+            "0": {"vector": [1.0, 1.0, 1.0], "easing": "ease_in_out"},
+            "0.4": {"vector": [1.4, 1.0, 1.4], "easing": "ease_in_out"},
+            "0.8": {"vector": [1.0, 1.0, 1.0], "easing": "ease_in_out"}
+          }
+        }
+      }
+    },
+    {
+      "name": "flash",
+      "length": 0.35,
+      "loop": "once",
+      "animators": {
+        "bone-root": {
+          "scale": {
+            "0": {"vector": [1.0, 1.0, 1.0], "easing": "ease_out"},
+            "0.12": {"vector": [1.9, 1.0, 1.9], "easing": "ease_out"},
+            "0.35": {"vector": [1.0, 1.0, 1.0], "easing": "ease_in"}
+          }
+        }
+      }
+    }
+  ]
+}

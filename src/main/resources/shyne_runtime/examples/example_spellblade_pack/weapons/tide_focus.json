@@ -1,0 +1,16 @@
+{
+  "weapon_id": "sea.tide_focus",
+  "display_name": "Tide Focus",
+  "item_id": "minecraft:heart_of_the_sea",
+  "model_id": "example_spellblade_pack:arcane_bolt",
+  "class_tag": "focus",
+  "granted_skills": ["sea.arc", "sea.riptide", "sea.guard", "sea.void_finish"],
+  "stat_modifiers": {
+    "power": 4.0,
+    "focus": 3.0,
+    "vitality": 1.0
+  },
+  "payload": {
+    "swing_animation": "flash"
+  }
+}

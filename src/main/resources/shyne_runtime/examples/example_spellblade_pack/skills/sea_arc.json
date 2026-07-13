@@ -1,0 +1,22 @@
+{
+  "skill_id": "sea.arc",
+  "display_name": "Sea Arc",
+  "description": "Starter sea projectile for the spellblade example.",
+  "cast_type": "projectile",
+  "default_slot": "primary",
+  "mana_cost": 7,
+  "cooldown_ticks": 10,
+  "combo_window_ticks": 18,
+  "model_id": "example_spellblade_pack:arcane_bolt",
+  "animation": "flash",
+  "tags": ["sea", "starter", "projectile"],
+  "requirement": {
+    "min_level": 1,
+    "required_skills": [],
+    "required_weapon_tag": "focus"
+  },
+  "payload": {
+    "projectile_speed": 1.35,
+    "damage": 7.0
+  }
+}

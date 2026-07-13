@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Shyne Avatar Manifest",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "main",
+    "model"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "main": {
+      "type": "string",
+      "default": "script.lua"
+    },
+    "model": {
+      "type": "string",
+      "default": "model.bbmodel"
+    },
+    "online_sync": {
+      "type": "boolean"
+    },
+    "replace_vanilla": {
+      "type": "boolean",
+      "default": true
+    },
+    "description": {
+      "type": "string"
+    },
+    "first_person_masking": {
+      "type": "boolean"
+    },
+    "local_camera": {
+      "type": "boolean"
+    },
+    "texture_sync_mode": {
+      "type": "string",
+      "enum": [
+        "metadata",
+        "manifest",
+        "strict"
+      ]
+    },
+    "synced_schema": {
+      "type": "string"
+    }
+  }
+}

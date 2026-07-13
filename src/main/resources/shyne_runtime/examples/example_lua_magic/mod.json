@@ -1,0 +1,9 @@
+{
+  "id": "example_lua_magic",
+  "name": "Example Lua Magic",
+  "version": "1.0.0",
+  "author": "OpenAI",
+  "description": "Example scripted mod running on Lua",
+  "script_engine": "lua",
+  "entry": "main.lua"
+}

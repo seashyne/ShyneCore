@@ -1,0 +1,9 @@
+{
+    "id":          "example_greeter",
+    "name":        "Example Greeter",
+    "version":     "1.0.0",
+    "author":      "seashyne",
+    "description": "Greets players when they join and gives them a starter item.",
+    "script_engine": "lua",
+    "entry": "main.lua"
+}

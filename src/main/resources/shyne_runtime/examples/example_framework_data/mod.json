@@ -1,0 +1,7 @@
+{
+  "id": "example_framework_data",
+  "name": "Example Framework Data",
+  "version": "2.0.0",
+  "script_engine": "lua",
+  "entry": "main.lua"
+}

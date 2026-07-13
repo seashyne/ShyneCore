@@ -1,0 +1,63 @@
+{
+  "meta": {"format_version": "4.10", "model_format": "free", "box_uv": false},
+  "name": "Aura Ring",
+  "resolution": {"width": 32, "height": 32},
+  "textures": [
+    {"id": "0", "name": "aura_ring", "relative_path": "../textures/aura_ring.png", "width": 32, "height": 32}
+  ],
+  "elements": [
+    {
+      "name": "ring_cube",
+      "type": "cube",
+      "from": [-4, 0, -4],
+      "to": [4, 1, 4],
+      "origin": [0, 0.5, 0],
+      "parent": "bone-root",
+      "faces": {
+        "north": {"uv": [0, 0, 8, 1]},
+        "south": {"uv": [0, 1, 8, 2]},
+        "west":  {"uv": [8, 0, 9, 1]},
+        "east":  {"uv": [9, 0, 10, 1]},
+        "up":    {"uv": [0, 2, 8, 10]},
+        "down":  {"uv": [8, 2, 16, 10]}
+      }
+    }
+  ],
+  "outliner": [
+    {"name": "root", "uuid": "bone-root", "origin": [0, 0.5, 0], "children": []}
+  ],
+  "animations": [
+    {
+      "name": "pulse",
+      "length": 1.2,
+      "loop": "loop",
+      "animators": {
+        "bone-root": {
+          "rotation": {
+            "0": {"vector": [0, 0, 0], "easing": "linear"},
+            "1.2": {"vector": [0, 360, 0], "easing": "linear"}
+          },
+          "scale": {
+            "0": {"vector": [1.0, 1.0, 1.0], "easing": "ease_in_out"},
+            "0.6": {"vector": [1.25, 1.0, 1.25], "easing": "ease_in_out"},
+            "1.2": {"vector": [1.0, 1.0, 1.0], "easing": "ease_in_out"}
+          }
+        }
+      }
+    },
+    {
+      "name": "flash",
+      "length": 0.4,
+      "loop": "once",
+      "animators": {
+        "bone-root": {
+          "scale": {
+            "0": {"vector": [1.0, 1.0, 1.0], "easing": "ease_out"},
+            "0.15": {"vector": [1.8, 1.0, 1.8], "easing": "ease_out"},
+            "0.4": {"vector": [1.0, 1.0, 1.0], "easing": "ease_in"}
+          }
+        }
+      }
+    }
+  ]
+}

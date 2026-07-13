@@ -1,0 +1,9 @@
+{
+  "id": "example_merling",
+  "name": "Example Merling Avatar",
+  "version": "1.0.0",
+  "main": "script.lua",
+  "model": "model.bbmodel",
+  "replace_vanilla": true,
+  "description": "Figura-like self avatar example for Shyne Core 2.3.0"
+}

@@ -1,0 +1,15 @@
+{
+  "weapon_id": "template.arcane_focus",
+  "display_name": "Arcane Focus",
+  "item_id": "minecraft:amethyst_shard",
+  "model_id": "template_mod_magic_shot:arcane_bolt",
+  "class_tag": "focus",
+  "granted_skills": ["template.magic_shot"],
+  "stat_modifiers": {
+    "power": 2.0,
+    "focus": 2.0
+  },
+  "payload": {
+    "swing_animation": "flash"
+  }
+}

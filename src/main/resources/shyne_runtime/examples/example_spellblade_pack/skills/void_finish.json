@@ -1,0 +1,23 @@
+{
+  "skill_id": "sea.void_finish",
+  "display_name": "Void Finish",
+  "description": "Ultimate finisher with combo and explosive projectile.",
+  "cast_type": "projectile",
+  "default_slot": "ultimate",
+  "mana_cost": 26,
+  "cooldown_ticks": 30,
+  "combo_window_ticks": 36,
+  "model_id": "example_spellblade_pack:arcane_bolt",
+  "animation": "flash",
+  "tags": ["sea", "ultimate", "finisher"],
+  "requirement": {
+    "min_level": 3,
+    "required_skills": ["sea.arc", "sea.riptide", "sea.guard"],
+    "required_weapon_tag": "focus"
+  },
+  "payload": {
+    "projectile_speed": 2.1,
+    "damage": 14.0,
+    "explode_radius": 2.5
+  }
+}

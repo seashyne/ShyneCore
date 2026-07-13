@@ -1,0 +1,29 @@
+{
+    "schemaVersion": 1,
+    "id": "shyne-core",
+    "version": "${version}",
+    "name": "Shyne Core",
+    "description": "Lua-powered avatar, skill and special-power framework for Minecraft.",
+    "authors": ["seashyne"],
+    "contact": {
+        "homepage": "https://github.com/seashyne/shyne-core",
+        "sources":  "https://github.com/seashyne/shyne-core"
+    },
+    "license": "MIT",
+    "icon": "assets/shyne-core/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main":   ["seashyne.shynecore.ShyneCore"],
+        "client": ["seashyne.shynecore.client.ShyneCoreClient"]
+    },
+    "mixins": [
+        "shyne-core.mixins.json",
+        { "config": "shyne-core.client.mixins.json", "environment": "client" }
+    ],
+    "depends": {
+        "fabricloader": ">=0.19.1",
+        "minecraft":    "~26.1.2",
+        "java":         ">=25",
+        "fabric-api":   "*"
+    }
+}

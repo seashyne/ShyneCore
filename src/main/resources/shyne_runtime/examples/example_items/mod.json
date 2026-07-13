@@ -1,0 +1,9 @@
+{
+    "id":          "example_items",
+    "name":        "Example Items Kit",
+    "version":     "1.0.0",
+    "author":      "seashyne",
+    "description": "Gives players starter kits and handles chat-based item shop commands.",
+    "script_engine": "lua",
+    "entry": "main.lua"
+}

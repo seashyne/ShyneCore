@@ -1,0 +1,9 @@
+{
+  "id": "template_mod_magic_shot",
+  "name": "Template Mod Magic Shot",
+  "version": "2.1.0",
+  "author": "Seashyne",
+  "description": "Template mod for Shyne Core that equips a magic projectile skill and can be reloaded in-game.",
+  "script_engine": "lua",
+  "entry": "main.lua"
+}

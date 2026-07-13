@@ -1,0 +1,9 @@
+{
+  "id": "example_spellblade_pack",
+  "name": "Example Spellblade Pack",
+  "version": "2.1.0",
+  "author": "Seashyne",
+  "description": "Ready-to-use Lua content pack with skills, weapon data, and reload-friendly hooks.",
+  "script_engine": "lua",
+  "entry": "main.lua"
+}

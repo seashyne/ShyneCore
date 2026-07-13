@@ -1,0 +1,9 @@
+{
+  "id": "example_lua_easy_magic",
+  "name": "Example Lua Easy Magic",
+  "version": "1.0.0",
+  "author": "OpenAI",
+  "description": "Example Lua mod using the easy Figura-like helper layer",
+  "script_engine": "lua",
+  "entry": "main.lua"
+}

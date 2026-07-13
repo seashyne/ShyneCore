@@ -1,0 +1,10 @@
+{
+  "id": "example_online_merling",
+  "name": "Example Online Merling Avatar",
+  "version": "1.0.0",
+  "main": "script.lua",
+  "model": "model.bbmodel",
+  "replace_vanilla": true,
+  "online_sync": true,
+  "description": "Online-sync avatar example for Shyne Core 2.4.0"
+}

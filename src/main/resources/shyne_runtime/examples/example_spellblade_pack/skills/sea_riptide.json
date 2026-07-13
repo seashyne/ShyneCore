@@ -1,0 +1,22 @@
+{
+  "skill_id": "sea.riptide",
+  "display_name": "Riptide Lance",
+  "description": "Faster heavy projectile for the secondary slot.",
+  "cast_type": "projectile",
+  "default_slot": "secondary",
+  "mana_cost": 13,
+  "cooldown_ticks": 16,
+  "combo_window_ticks": 20,
+  "model_id": "example_spellblade_pack:arcane_bolt",
+  "animation": "spin",
+  "tags": ["sea", "heavy", "projectile"],
+  "requirement": {
+    "min_level": 2,
+    "required_skills": ["sea.arc"],
+    "required_weapon_tag": "focus"
+  },
+  "payload": {
+    "projectile_speed": 1.85,
+    "damage": 10.0
+  }
+}
